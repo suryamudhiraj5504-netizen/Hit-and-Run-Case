@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/* *{
+    background-image: url("C:\Users\SE\Desktop\HTML\hitandrun.jpg");
+} */
+        body {
+  background-repeat: no-repeat;
+  background-attachment: fixed;  
+  background-size: cover;
+  background-color: #ffdbbb;
+  opacity: 100%;
+        	}
+            h1
+            {
+                color: green;
+                text-align: center;
+            }
+            #p1
+            {
+                color: black;
+                text-align: center;
+            }
+            section[id="about"] {
+                background-color: #EDF2EC;
+                padding: 20px;
+                margin: 20px;
+                border-radius: 20px;
+            }
+        nav {
+            background-color: #FAF8F5;
+
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+        }
+        section[id="contact"] {
+            /* background-image: url("hitandrun.jpg"); */
+            background-color: #245f73;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+	    
+        }
+        section[id="services"] {
+            background-color: #c8906d;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        section[id="complaint"] {
+            background-image:url("hhhhhhhhh.jpg");
+            background-size:cover;
+            background-repeat: no-repeat;
+            background-color: lightcoral;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        
+        }
+        section[id="status"] {
+            background-color: rgb(253, 156, 127);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        section[id="emergency"] {
+            background-color: #ccb499;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        section[id="admin"] {
+            background-color: #d6794d;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        input:hover
+        {
+            background-color: cyan;
+        }
+	{
+	    background-color: gold;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+       
+	  }
+      #p2{
+        background-color: orange;
+        padding: 5px;
+        margin: 5px;
+        border: 5px;
+        width: 200px;
+        border-radius: 10px;
+      }
+      #p3{
+         background-color: orange;
+        padding: 5px;
+        margin: 5px;
+        border: 5px;
+        width: 200px;
+        border-radius: 10px;
+      }
+      #p4{
+         background-color: orange;
+        padding: 5px;
+        margin: 5px;
+        border: 5px;
+        width: 200px;
+        border-radius: 10px;
+      }
+
+    </style>
+</head>
+<body>
+    <main>
+    <h1>VaahanWitness</h1>
+    <p id="p1"><strong>A simple website to file complaints about hit and runs.</strong></p>
+    <p id="p1">Affiliated with Hyderabad traffic police.</p>
+    <hr>
+    <nav>
+        <a href="#about">About Us|</a>
+        <a href="#contact">Contact Us|</a>
+        <a href="#services">Services|</a>
+        <a href="#complaint">File Complaint|</a>
+        <a href="#status">Complaint status|</a>
+        <a href="#emergency">Emergency Services|</a>
+        <a href="#admin">Admin portal</a>
+    </nav>
+    <hr>
+    <section id="about" >
+        <h2>About Us:</h2>
+        <p>VaahanWitness is a platform that allows citizens to report hit and run incidents in Hyderabad. Our goal is to assist the traffic police in identifying offenders and ensuring justice for victims.</p>
+        <p>We are committed to making Hyderabad a safer place for all road users.</p>
+        <p>Through our platform, we aim to create a more accountable and transparent system for reporting and addressing hit and run incidents.</p>
+        <p>Anyone can use our platform to report hit and run incidents and help us make Hyderabad a safer place for all.</p>
+        
+        <hr>
+    </section>
+    <section id="contact">
+        <h2>Contact Us:</h2>
+        <p >If you have any questions or concerns, please feel free to reach out to us at any time.</p>
+        <p >Email:VaahanWitness@gmail.com</p>
+        <p id="p4"><a href="123-456-7890">Phone: 123-456-7890</a></p>
+	    <p id="p2"><a href="9876543210"> Alternate Mobile Number:9876543210</a></p>
+	    <p id="p3"><a href="1800-123-456"> Landline No: 1800-123-456</a></p>
+    </section>
+    <hr>    
+    <section id="services">
+        <h2>Services:</h2>
+        <ul>
+            <li>File a complaint about hit and run incidents.</li>
+            <li>Check the status of your complaint.</li>
+            <li>Access emergency services in case of accidents.</li>
+            <li>Receive updates on the progress of your complaint.</li>
+        </ul>
+    </section>
+    <hr>
+    <section id="complaint">
+        <h2>File Complaint:</h2>
+        <p>To file a complaint, please provide the following information:</p>
+        <form action="submit_complaint" method="post">
+            <fieldset>
+                <legend>Complaint Form</legend>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="phone">Your Phone Number:</label>
+            <input type="text" id="phone" name="phone" required><br><br>
+            <label for="incident_date">Date of Incident:</label> 
+            <input type="date" id="incident_date" name="incident_date" required><br><br>
+            <label for="incident_details">Incident Details:</label><br>
+            <textarea id="incident_details" name="incident_details" rows="4" cols="50" required></textarea><br><br>
+            <label for="vehicle_details">Vehicle Details (if known):</label><br>
+            <input type="text" id="vehicle_details" name="vehicle_details"><br><br>
+            <label for="location">Location of Incident:</label><br>
+            <input type="text" id="location" name="location" required><br><br>
+            <label for="identity_marks">Vehicle Identification Details:</label><br>
+            <input type="text" id="identity_marks" name="identity_marks"><br><br>
+            <label for="witness_details">Witness Details (if any):</label><br>
+            <input type="text" id="witness_details" name="witness_details"><br><br>
+            <label for="photos">Upload Photos (png, jpeg, jpg):</label><br>
+            <input type="file" id="photos" name="photos" placeholder="Upload photos(jpeg,jpg,png)"><br><br>
+            <label for="videos">Upload Videos (mp4, avi, mov):</label><br>
+            <input type="file" id="videos" name="videos" placeholder="Upload videos(mp4, avi, mov)"><br><br>
+            <input type="submit" value="Submit Complaint">
+            </fieldset>
+        </form> 
+        <p >You can submit your complaint through our online form or by contacting us directly.</p>
+    </section><hr>
+    <section id="status">
+        <h2>Complaint Status:</h2>
+        <p>To check the status of your complaint, please enter your complaint ID below:</p>
+        <form action="check_status" method="post">
+            <label for="complaint_id">Complaint ID:</label>
+            <input type="text" id="complaint_id" name="complaint_id" required><br><br>
+            <input type="submit" value="Check Status">
+ 	</form>
+    </section><hr>
+    <section id="emergency">
+        <h2>Emergency Services:</h2>
+        <p>In case of an emergency, please contact the following numbers:</p>
+        <a href="tel:101">Fire: 101</a>
+        <a href="tel:108">Ambulance: 108</a><br>
+    </section><hr>
+    <section id="admin">
+        <h2>Admin Portal:</h2>
+        <p>For administrative access, please log in below:</p>
+        <form action="admin_login" method="post">
+            <label for="admin_name">Username:</label>
+            <input type="text" id="admin_name" name="admin_username" required><br><br>
+            <label for="admin_password">Password:</label>
+            <input type="password" id="admin_password" name="admin_password" required><br><br>
+            <input type="submit" value="Login">
+        </form>
+        <p><strong>for Any Queries or Concerns, Contact us:</strong></p>
+        <p><a href="VaahanWitnessj@gmail.com">Email to: VaahanWitness@gmail.com</a>|contact:<a href="1234567890">Phone: 1234567890</a> &bull;<a href="#about"> Back to Top</a>&uArr;</p>
+    </section>
+
+    </main><hr>
+    <footer>
+        <p><b>&copy; 2026 VaahanWitness. All rights reserved. </b></p>
+    </footer>
+</body>
+</html>
